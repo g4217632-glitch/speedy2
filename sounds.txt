@@ -1,0 +1,27 @@
+name: Банановая кожурка
+desc: Раздражает своим присутствием.
+bananapeel.mp3
+
+name: Гав-гав!
+desc: Собачка. С одним нюансом.
+bark.mp3
+
+name: Роблокс
+desc: Тях.
+roblox.mp3
+
+name: Пощечина
+desc: Come slap slap me again
+slap.mp3
+
+name: Брух
+desc: Bruh.
+bruh.mp3
+
+name: Костяшка
+desc: Больновато.
+crack.mp3
+
+name: Труба
+desc: Основной инструмент Hardtekk мэйкеров.
+truba.mp3

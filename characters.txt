@@ -1,0 +1,49 @@
+name: Классик Speedy
+desc: Классический Speedy. Летит быстрее пули!
+personash.png
+
+name: Бекон Speedy
+desc: Отсылка на роблокс. Speedy стал милым бекончиком.
+baconspeedy.png
+
+name: Райский Speedy
+desc: Он же... Ангел? Это сон?
+heavenpeedy.png
+
+name: После полевых испытаний
+desc: Джунгли сделали из него Рэмбо.
+rambospeedy.png
+
+name: Гоблин-котик
+desc: Что ты, бл*дь, такое?!
+WhoIsIt.png
+
+name: Speedy Brooklyn Awards
+desc: Speedy побывал в Brooklyn.
+brooklynspeedy.png
+
+name: Speedy 2025
+desc: Другой вид классического Speedy.
+speedy2025.png
+
+name: Нуар
+desc: Speedy родился богом, но осознал он это только сейчас.
+nuarspeedy.png
+
+name: Quicksilver
+desc: Ощущение Quicksilver прожигает Speedy насквозь
+quicksilver.png
+
+name: Nirvana
+desc: Speedy решил послушать хорошие группы. Слишком сильно погрузился
+nirvanaspeedy.png
+
+name: Black Peedy
+desc: Тёмная сторона Speedy.
+code
+blackspeedy.png
+
+name: Мутант
+desc: ???
+code
+mutantspeedy.png
